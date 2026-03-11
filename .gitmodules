@@ -1,0 +1,3 @@
+[submodule "my-utils"]
+	path = my-utils
+	url = ../ExternalUtils
